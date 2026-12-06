@@ -1,0 +1,20 @@
+# Private vault files & unlocked folders — NEVER commit!
+KhoMatKhau/
+KhoMatKhau._*/
+*.lock
+*.lock.bak.*
+*.lock.tmp.*
+*Cuu_Ho*.txt
+*Recovery*.txt
+
+# Compiled portable binary (publish via GitHub Releases or build with src\build.bat)
+/PassSec.exe
+*.pdb
+selftest.log
+
+# IDE / OS artifacts
+.vs/
+bin/
+obj/
+Thumbs.db
+desktop.ini
